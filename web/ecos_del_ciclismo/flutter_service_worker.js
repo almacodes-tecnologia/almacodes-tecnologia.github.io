@@ -154,8 +154,8 @@ const RESOURCES = {"assets/AssetManifest.bin": "9546e6060e33f5e9a4a3fde5206b1bd3
 "assets/assets/imagenes/momentos/tecnologia.webp": "35c2b442bca792fb450ebb0b607e9577",
 "assets/assets/imagenes/momentos/victoria.webp": "485c0f5a76dd85d15f6083a276888b79",
 "assets/FontManifest.json": "dc3d03800ccca4601324923c0b1d6d57",
-"assets/fonts/MaterialIcons-Regular.otf": "677909fe69d6b61320cd3c03ea880e2c",
-"assets/NOTICES": "cca6283c23de99569725088ba52b27e8",
+"assets/fonts/MaterialIcons-Regular.otf": "991b355161e6d0c667322c1e9ade2dd5",
+"assets/NOTICES": "b241d676fb47da44763f29b2b4aacb8f",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "canvaskit/canvaskit.js": "140ccb7d34d0a55065fbd422b843add6",
@@ -172,16 +172,16 @@ const RESOURCES = {"assets/AssetManifest.bin": "9546e6060e33f5e9a4a3fde5206b1bd3
 "canvaskit/skwasm_heavy.wasm": "8034ad26ba2485dab2fd49bdd786837b",
 "favicon.png": "5dcef449791fa27946b3d35ad8803796",
 "flutter.js": "888483df48293866f9f41d3d9274a779",
-"flutter_bootstrap.js": "054198d4af25729e475928abb940505a",
+"flutter_bootstrap.js": "774cd543879037acf014c3ea4397c4df",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
 "icons/Icon-512.png": "96e752610906ba2a93c65f8abe1645f1",
 "icons/Icon-maskable-192.png": "c457ef57daa1d16f64b27b786ec2ea3c",
 "icons/Icon-maskable-512.png": "301a7604d45b3e739efc881eb04896ea",
-"index.html": "a858f78661ef0310769855426834d8ee",
-"/": "a858f78661ef0310769855426834d8ee",
-"main.dart.js": "32b3adc6381cbae6ba82ac1045d7c09b",
+"index.html": "11019b99e0c6454412aab9090677e57b",
+"/": "11019b99e0c6454412aab9090677e57b",
+"main.dart.js": "799551dd331140ee3855d47588a2594e",
 "manifest.json": "59cba84417d7c69bf9a79f18835c2114",
-"version.json": "34cb390daba70372665ab898dee44cf2"};
+"version.json": "0bd52f6141da2246bea08f5b4d769ce5"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",
